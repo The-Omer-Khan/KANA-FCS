@@ -425,3 +425,4 @@ void handleData() {
   json += "}";
   
   server.send(200, "application/json", json);
+}
